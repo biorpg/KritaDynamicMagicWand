@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=dynamic_magic_wand
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Dynamic Magic Wand
+Comment=Drag from a seed pixel to adjust selection tolerance on the canvas

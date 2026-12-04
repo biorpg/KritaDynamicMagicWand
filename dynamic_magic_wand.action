@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+  <Actions category="Scripts">
+    <text>Scripts</text>
+    <Action name="dynamic_magic_wand_activate">
+      <text>Dynamic Magic Wand</text>
+      <shortcut>Shift+Q</shortcut>
+      <toolTip>Toggle the dynamic magic wand on the active canvas</toolTip>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+    </Action>
+  </Actions>
+</ActionCollection>
