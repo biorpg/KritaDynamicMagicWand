@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Dynamic Magic Wand</title>
+<h1>Dynamic Magic Wand</h1>
+<p>Open an 8-bit RGB/Alpha image in Krita 5.x. Choose Tools → Scripts → Dynamic Magic Wand, press Shift+Q, or use the button under Settings → Dockers → Dynamic Magic Wand.</p>
+<p>Press on a pixel, drag away to raise the threshold, and drag back to lower it. The blue tint shows the incoming region, including partial coverage. Release to apply the selection and show Krita’s selection outline when selection display is enabled. Press Esc on the canvas to cancel a drag and exit.</p>
+<h2>Action</h2>
+<p>Choose Replace, Add, Subtract, Intersect, or Symmetric difference. Hold Ctrl when pressing to add, Shift or Alt to subtract, or Ctrl+Shift to intersect. Releasing the modifier during a drag preserves the chosen action. Invert final selection reverses the combined result within the canvas.</p>
+<h2>Reference</h2>
+<p>Choose the current layer, all visible layers, or color-labeled layers. For the last option, open Choose layer labels and check the labels to include. A selected group contributes its visible contents. Labeled sampling uses a temporary document copy.</p>
+<h2>Selection Extent</h2>
+<p>Similar pixels compares against the starting pixel. Until boundary color expands up to the color chosen with the color button. Threshold sets the allowed difference on a 1–100 scale across RGB and alpha. Spread controls how much of the accepted range is fully selected. Set it to 100% for a hard cutoff.</p>
+<p>Contiguous only follows four-connected pixels. Turn it off for matching regions throughout the image. Close gap limits propagation through narrow passages. Use selection as boundary confines matching to the existing selection when you start inside it.</p>
+<p>Drag a value bar to adjust it. Right-click to enter an exact number, or focus the bar and use the arrow keys.</p>
+<h2>Adjustments</h2>
+<p>Positive Grow / shrink values expand the region. Negative values contract it. Stop growing at darkest pixel limits expansion across dark or opaque edges. Anti-alias softens corners on stepped edges. A positive feather radius softens the whole boundary and takes precedence over anti-alias. Adjustments apply before combining the region with the existing selection.</p>
+<p>The wand has its own color-distance, edge-smoothing and gap-closing calculations. A given threshold or radius can produce different pixels from Krita’s built-in tool. Detailed masks and large documents take longer to process.</p></html>
